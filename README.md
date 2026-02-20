@@ -32,9 +32,9 @@ npm run dev
 
 ## 🏞️ Proje Görselleri
 
-[](./project-views/tickets-mobile.png)
-[](./project-views/tickets-desktop.png)
-[](./project-views/tickets.gif)
+![](./project-views/tickets-mobile.png)
+![](./project-views/tickets-desktop.png)
+![](./project-views/tickets.gif)
 
 Geri bildirimlere açığım 🙌
 
