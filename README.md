@@ -1,36 +1,29 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚀 Ticket Yönetim Projesi Geliştirdim!
 
-## Getting Started
+Fullstack bir Ticket Yönetim Uygulaması geliştirdim.
+Projede hem frontend hem backend tarafını Next.js ile geliştirdim ve uçtan uca bir yapı kurdum.
 
-First, run the development server:
+## 🛠 Kullandığım Teknolojiler:
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+⚡ Next.js (Fullstack yapı – API Routes + Frontend)
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+📊 Chart.js (Ticket analiz ve istatistik görselleştirme)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+🍃 MongoDB (Veritabanı)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+🎨 Modern & responsive UI tasarımı
 
-## Learn More
+## ✨ Proje Özellikleri:
 
-To learn more about Next.js, take a look at the following resources:
+- Temel CRUD operasyonları (Create, Read, Update, Delete)
+- Ticket oluşturma ve güncelleme sistemi
+- Kategori / durum bazlı takip
+- Chart.js ile analiz ve istatistik ekranı
+- Dinamik ve performans odaklı yapı
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Geri bildirimlere açığım 🙌
+Projeyi incelemek isteyenler için:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+🔗 GitHub: https://github.com/Bahadir34
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+#nextjs #fullstack #mongodb #chartjs #webdevelopment #javascript #softwaredevelopment #learningbydoing
