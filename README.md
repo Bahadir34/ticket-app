@@ -21,9 +21,21 @@ Projede hem frontend hem backend tarafını Next.js ile geliştirdim ve uçtan u
 - Chart.js ile analiz ve istatistik ekranı
 - Dinamik ve performans odaklı yapı
 
-Geri bildirimlere açığım 🙌
-Projeyi incelemek isteyenler için:
+## 💻 Projeye Erişmek İçin
 
-🔗 GitHub: https://github.com/Bahadir34
+```bash
+git clone https://github.com/Bahadir34/ticket-app.git
+open ticket-app
+npm install
+npm run dev
+```
+
+## 🏞️ Proje Görselleri
+
+[](./project-views/tickets-mobile.png)
+[](./project-views/tickets-desktop.png)
+[](./project-views/tickets.gif)
+
+Geri bildirimlere açığım 🙌
 
 #nextjs #fullstack #mongodb #chartjs #webdevelopment #javascript #softwaredevelopment #learningbydoing
